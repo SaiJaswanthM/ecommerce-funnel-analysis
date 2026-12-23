@@ -1,0 +1,4 @@
+step,stage,sessions,conv_from_prev,conv_from_view
+1,View,488586,1.0,1.0
+2,Cart,41261,0.0844,0.0844
+3,Purchase,20710,0.5019,0.0424

@@ -1,0 +1,6 @@
+sort_order,depth,sessions,share_of_sessions,cart_rate,purchase_rate
+1,0-1 views,365675,0.7453,0.0396,0.0264
+2,2 views,70799,0.1443,0.1478,0.0751
+3,3-4 views,35064,0.0715,0.2469,0.1396
+4,5-9 views,14583,0.0297,0.3654,0.2113
+5,10+ views,4512,0.0092,0.5173,0.3132

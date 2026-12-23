@@ -1,0 +1,4 @@
+sort_order,metric,base,base_count,converted,rate
+1,Repeat-purchase rate,buyers,21304,2491,0.1169
+2,First-session conversion,sessions,407237,15299,0.0376
+3,Returning-session conversion,sessions,83396,9049,0.1085

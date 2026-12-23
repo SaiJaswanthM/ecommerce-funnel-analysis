@@ -1,0 +1,7 @@
+sort_order,price_band,product_group,carts,purchases,cart_to_purchase
+1,Under 50,PC components,869,326,0.3751
+1,Under 50,Everything else,17466,9450,0.5411
+2,50 to 250,PC components,7378,2880,0.3903
+2,50 to 250,Everything else,11719,5708,0.4871
+3,250 and over,PC components,9309,3634,0.3904
+3,250 and over,Everything else,2264,985,0.4351
